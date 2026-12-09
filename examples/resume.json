@@ -1,0 +1,111 @@
+{
+  "name": "Alex Chen",
+  "headline": "Graduate Software Engineer",
+  "contact": [
+    "Sydney, NSW",
+    "0400 000 000",
+    "alex.chen@example.com",
+    "[github.com/alexchen](https://github.com/alexchen)",
+    "[linkedin.com/in/alexchen](https://linkedin.com/in/alexchen)"
+  ],
+  "note": "**Work rights:** full work rights in Australia. **Available immediately.**",
+  "settings": {
+    "theme": "classic",
+    "paper": "A4",
+    "accent": "#2f5f9e",
+    "font_size": 10.3,
+    "margin_mm": [11, 13]
+  },
+  "sections": [
+    {
+      "title": "Profile",
+      "type": "text",
+      "text": "Computer science graduate who builds backends and data tools. Two software internships, a team capstone delivered to an industry client, and a habit of measuring before optimising. Looking for a graduate software or data role."
+    },
+    {
+      "title": "Skills",
+      "type": "table",
+      "rows": [
+        ["Languages", "Python, Java, SQL, TypeScript, JavaScript"],
+        ["Backend", "Spring Boot, Node.js / Express, FastAPI, REST API design, OAuth 2.0"],
+        ["Data", "Pandas, NumPy, scikit-learn, PostgreSQL, MySQL, Redis"],
+        ["Tools", "Docker, Nginx, Linux, Git / GitHub Actions, Jira"]
+      ]
+    },
+    {
+      "title": "Experience",
+      "type": "entries",
+      "items": [
+        {
+          "title": "Backend Developer Intern",
+          "org": "Example Commerce Pty Ltd",
+          "date": "Jul 2025 – Feb 2026",
+          "bullets": [
+            "Built REST APIs in Java / Spring Boot for orders and user accounts, with unit tests for every module.",
+            "Cut average API response time from about 450 ms to 280 ms with Redis caching and reworked SQL indexes.",
+            "Fixed payment callback validation and added retries, raising payment success from 89% to 95%."
+          ]
+        },
+        {
+          "title": "Mobile Developer Intern",
+          "org": "Sample Apps Studio",
+          "date": "Dec 2024 – Feb 2025",
+          "bullets": [
+            "Built the main screens of a fitness app in Flutter, from design to release.",
+            "Wrote 30+ test cases and fixed the crashes they found."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "type": "entries",
+      "items": [
+        {
+          "title": "Local Services Marketplace",
+          "org": "capstone with an industry client",
+          "date": "2026",
+          "subtitle": "Backend lead, 8-person team",
+          "bullets": [
+            "Designed a 23-table PostgreSQL schema with numbered migrations that eight people kept in sync.",
+            "Built an LLM agent that turns a plain-language request into a job and calls the backend as tools, so it only answers from live data.",
+            "Ran the API, database and Nginx in Docker on a cloud VM for weekly client demos."
+          ]
+        },
+        {
+          "title": "resume-pdf-kit",
+          "date": "2026",
+          "bullets": [
+            "This tool: JSON to print-ready PDF with headless Chrome, plus a page-fill check."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "type": "entries",
+      "items": [
+        {
+          "title": "Master of Computer Science",
+          "org": "Example University",
+          "date": "2025 – 2026",
+          "text": "Major: Data Science & AI | WAM 77 (Distinction)"
+        },
+        {
+          "title": "Bachelor of Computer Science",
+          "org": "Sample College",
+          "date": "2020 – 2024",
+          "text": "GPA 3.5 / 4.0 | Outstanding Graduate Award"
+        }
+      ]
+    },
+    {
+      "title": "Certifications",
+      "type": "list",
+      "items": [
+        "Google Data Analytics Professional Certificate, 2026",
+        "AWS Cloud Practitioner, 2025"
+      ]
+    }
+  ]
+}

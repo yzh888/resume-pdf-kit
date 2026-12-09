@@ -1,0 +1,7 @@
+/* classic: coloured name and ruled section headings. */
+h1 { font-size: 20pt; color: color-mix(in srgb, var(--accent) 70%, #000); }
+.headline { font-size: 11.5pt; color: var(--muted); margin-top: 1px; }
+.contact { margin: 2px 0 3px; }
+.note { background: color-mix(in srgb, var(--accent) 9%, #fff); border-left: 3px solid var(--accent); padding: 3px 8px; margin-top: 4px; }
+h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .5px; color: var(--accent);
+     border-bottom: 1.2px solid var(--accent); margin: 9px 0 3px; padding-bottom: 1px; }

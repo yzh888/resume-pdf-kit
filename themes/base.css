@@ -1,0 +1,24 @@
+/* Shared layout. Themes override the variables and add their own look. */
+:root {
+  --font: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  --text: #111;
+  --muted: #333;
+}
+* { box-sizing: border-box; }
+body { font-family: var(--font); font-size: var(--font-size); line-height: 1.3; color: var(--text); margin: 0; }
+a { color: inherit; text-decoration: none; }
+h1 { margin: 0; line-height: 1.15; }
+p { margin: 2px 0; }
+ul { margin: 1px 0 0; padding-left: 16px; }
+li { margin: 1px 0; break-inside: avoid; }
+.row { display: flex; justify-content: space-between; gap: 8px; font-weight: bold; margin-top: 4px; }
+.row span:last-child { font-weight: normal; white-space: nowrap; }
+.sub { font-style: italic; color: var(--muted); }
+table.kv { border-collapse: collapse; width: 100%; }
+table.kv td { padding: 1px 0; vertical-align: top; }
+table.kv td:first-child { font-weight: bold; width: 26%; padding-right: 6px; }
+h2, .row, .sub { break-after: avoid; }
+.entry { break-inside: avoid-page; }
+.page-break { break-before: page; }
+/* Used by the page-fill check: lay out at the printed width on screen. */
+html.measure body { width: var(--content-width); }
