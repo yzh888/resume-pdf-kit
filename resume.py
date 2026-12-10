@@ -207,7 +207,11 @@ def find_browser(explicit=None):
 def _run_browser(browser, args, timeout=90):
     with tempfile.TemporaryDirectory() as profile:
         cmd = [browser, "--headless=new", "--disable-gpu", "--no-first-run",
-               "--no-default-browser-check", "--user-data-dir=" + profile] + args
+               "--no-default-browser-check", "--user-data-dir=" + profile]
+        if os.environ.get("CI"):
+            # CI containers often block Chrome's sandbox (no user namespaces).
+            cmd.append("--no-sandbox")
+        cmd += args
         res = subprocess.run(cmd, capture_output=True, timeout=timeout)
     return res
 

@@ -1,0 +1,24 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  example:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the example resume in every theme
+        run: |
+          for theme in classic compact; do
+            python resume.py build examples/resume.json -t "$theme" -o "out/$theme.pdf" --pages 1 --strict
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: example-pdfs
+          path: out/*.pdf
